@@ -6,7 +6,7 @@
 ![Интерфейс демо-витрины](preview.png)
 
 ## Живое демо в браузере
-- **Открыть демо-версию:** https://github.io
+- **Открыть демо-версию:** https://rmchel.github.io/mp-unit-auditor-demo/
 - **100% конфиденциальность (Zero-Leak):** ваши отчёты `.xlsx`, `.xls` и `.csv` обрабатываются локально в браузере.
 - **Без отправки на сервер:** ни одна цифра не покидает ваш компьютер.
 
@@ -21,7 +21,7 @@
 ## Полная PRO-версия (для селлеров и агентств)
 Нужен безлимитный аудит каталога (1 000+ SKU), Read-Only API WB/Ozon, парсинг конкурентов и алерты в Telegram?
 - **Написать в Telegram:** [Указать_ваш_Telegram](https://t.me)
-- **Профиль и инструменты студии:** https://github.com
+- **Профиль и инструменты студии:** https://github.comRMchel
 
 ---
 
@@ -29,4 +29,4 @@
 **Zero-Leak Marketplace Unit Economics & Stock Auditor (WB / Ozon)** is a client-side auditing tool for e-commerce sellers.
 It parses `.xlsx` and `.csv` SKU reports locally in the browser with zero server uploads, breaking down net profit
 across 10 distinct cost items, simulating promo discounts, and flagging logistics overcharges.
-For full automation (1,000+ SKU, Read-Only API sync, and daily competitor tracking), contact https://github.com.
+For full automation (1,000+ SKU, Read-Only API sync, and daily competitor tracking), contact https://github.comRMchel.
